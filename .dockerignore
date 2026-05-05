@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+.git
+.gitignore
+.dockerignore
+Dockerfile*
+*.md
+test
+.env
+.env.*
+.vscode
+.idea
+*.log
+npm-debug.log*
+.eslintcache
+*.tsbuildinfo
